@@ -1,0 +1,2816 @@
+{
+  "total_cases": 32,
+  "status_accuracy": 1.0,
+  "status_matches": 32,
+  "exact_case_accuracy": 0.3438,
+  "exact_case_matches": 11,
+  "sequence_accuracy": 0.3438,
+  "sequence_matches": 11,
+  "step_metrics": {
+    "expected_steps": 193,
+    "actual_steps": 191,
+    "matched_steps": 162,
+    "precision": 0.8482,
+    "recall": 0.8394,
+    "f1": 0.8438
+  },
+  "field_accuracy": {
+    "step_no": 0.8732,
+    "phase": 0.8439,
+    "system_id": 0.7268,
+    "resource_id": 0.6585,
+    "operation": 0.7268,
+    "state": 0.7366,
+    "evidence_id": 0.8585
+  },
+  "mismatch_count": 21,
+  "mismatches": [
+    {
+      "case_id": "case_03",
+      "email": "l.fontaine46@yahoo.com",
+      "audit_at": "2026-09-26T11:00:00Z",
+      "expected_status": "COMPLETE",
+      "actual_status": "COMPLETE",
+      "expected_step_count": 3,
+      "actual_step_count": 2,
+      "missing_steps": [
+        {
+          "step_no": 3,
+          "phase": "VERIFICATION",
+          "system_id": "analytics_platform",
+          "resource_id": "analytics_9406",
+          "operation": "VERIFY_RECORD_ANONYMIZED",
+          "state": "ANONYMIZED",
+          "evidence_id": "evidence_94"
+        }
+      ],
+      "extra_steps": [],
+      "field_diffs": [
+        {
+          "index": 3,
+          "field": "step_no",
+          "expected": 3,
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 3,
+          "field": "phase",
+          "expected": "VERIFICATION",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 3,
+          "field": "system_id",
+          "expected": "analytics_platform",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 3,
+          "field": "resource_id",
+          "expected": "analytics_9406",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 3,
+          "field": "operation",
+          "expected": "VERIFY_RECORD_ANONYMIZED",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 3,
+          "field": "state",
+          "expected": "ANONYMIZED",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 3,
+          "field": "evidence_id",
+          "expected": "evidence_94",
+          "actual": "<MISSING_STEP>"
+        }
+      ]
+    },
+    {
+      "case_id": "case_04",
+      "email": "thandiwe.n@gmail.com",
+      "audit_at": "2026-09-07T10:20:00Z",
+      "expected_status": "COMPLETE",
+      "actual_status": "COMPLETE",
+      "expected_step_count": 2,
+      "actual_step_count": 1,
+      "missing_steps": [
+        {
+          "evidence_id": "evidence_56",
+          "operation": "VERIFY_RECORD_ANONYMIZED",
+          "phase": "VERIFICATION",
+          "resource_id": "analytics_901",
+          "state": "ANONYMIZED",
+          "step_no": 2,
+          "system_id": "analytics_platform"
+        }
+      ],
+      "extra_steps": [],
+      "field_diffs": [
+        {
+          "index": 2,
+          "field": "step_no",
+          "expected": 2,
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 2,
+          "field": "phase",
+          "expected": "VERIFICATION",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 2,
+          "field": "system_id",
+          "expected": "analytics_platform",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 2,
+          "field": "resource_id",
+          "expected": "analytics_901",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 2,
+          "field": "operation",
+          "expected": "VERIFY_RECORD_ANONYMIZED",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 2,
+          "field": "state",
+          "expected": "ANONYMIZED",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 2,
+          "field": "evidence_id",
+          "expected": "evidence_56",
+          "actual": "<MISSING_STEP>"
+        }
+      ]
+    },
+    {
+      "case_id": "case_09",
+      "email": "k.appiah88@gmail.com",
+      "audit_at": "2026-09-16T09:00:00Z",
+      "expected_status": "INCOMPLETE",
+      "actual_status": "INCOMPLETE",
+      "expected_step_count": 5,
+      "actual_step_count": 4,
+      "missing_steps": [
+        {
+          "step_no": 3,
+          "phase": "VERIFICATION",
+          "system_id": "account_service",
+          "resource_id": "account_3960",
+          "operation": "VERIFY_RECORD_ABSENT",
+          "state": "ABSENT",
+          "evidence_id": ""
+        },
+        {
+          "step_no": 4,
+          "phase": "VERIFICATION",
+          "system_id": "security_service",
+          "resource_id": "audit_record_4902",
+          "operation": "VERIFY_RECORD_PRESENT",
+          "state": "PRESENT",
+          "evidence_id": ""
+        }
+      ],
+      "extra_steps": [
+        {
+          "step_no": 3,
+          "phase": "VERIFICATION",
+          "system_id": "account_service",
+          "resource_id": "account_061",
+          "operation": "VERIFY_RECORD_ABSENT",
+          "state": "ABSENT",
+          "evidence_id": ""
+        }
+      ],
+      "field_diffs": [
+        {
+          "index": 3,
+          "field": "resource_id",
+          "expected": "account_3960",
+          "actual": "account_061"
+        },
+        {
+          "index": 4,
+          "field": "system_id",
+          "expected": "security_service",
+          "actual": "backup_service"
+        },
+        {
+          "index": 4,
+          "field": "resource_id",
+          "expected": "audit_record_4902",
+          "actual": "backup_4978"
+        },
+        {
+          "index": 4,
+          "field": "operation",
+          "expected": "VERIFY_RECORD_PRESENT",
+          "actual": "VERIFY_RESTORE_BLOCKED"
+        },
+        {
+          "index": 4,
+          "field": "state",
+          "expected": "PRESENT",
+          "actual": "BLOCKED"
+        },
+        {
+          "index": 5,
+          "field": "step_no",
+          "expected": 5,
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 5,
+          "field": "phase",
+          "expected": "VERIFICATION",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 5,
+          "field": "system_id",
+          "expected": "backup_service",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 5,
+          "field": "resource_id",
+          "expected": "backup_4978",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 5,
+          "field": "operation",
+          "expected": "VERIFY_RESTORE_BLOCKED",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 5,
+          "field": "state",
+          "expected": "BLOCKED",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 5,
+          "field": "evidence_id",
+          "expected": "",
+          "actual": "<MISSING_STEP>"
+        }
+      ]
+    },
+    {
+      "case_id": "case_10",
+      "email": "nadia.ionescu@yahoo.com",
+      "audit_at": "2026-09-18T12:25:00Z",
+      "expected_status": "INCOMPLETE",
+      "actual_status": "INCOMPLETE",
+      "expected_step_count": 4,
+      "actual_step_count": 4,
+      "missing_steps": [
+        {
+          "evidence_id": "evidence_61",
+          "operation": "REPORT_REMAINING_RECORD",
+          "phase": "FINDING",
+          "resource_id": "support_002",
+          "state": "PRESENT",
+          "step_no": 1,
+          "system_id": "support_platform"
+        },
+        {
+          "evidence_id": "",
+          "operation": "DELETE_RECORD",
+          "phase": "REMEDIATION",
+          "resource_id": "support_002",
+          "state": "ABSENT",
+          "step_no": 2,
+          "system_id": "support_platform"
+        },
+        {
+          "evidence_id": "",
+          "operation": "VERIFY_RECORD_ABSENT",
+          "phase": "VERIFICATION",
+          "resource_id": "support_002",
+          "state": "ABSENT",
+          "step_no": 4,
+          "system_id": "support_platform"
+        }
+      ],
+      "extra_steps": [
+        {
+          "step_no": 1,
+          "phase": "FINDING",
+          "system_id": "support_replica",
+          "resource_id": "support_002",
+          "operation": "REPORT_REMAINING_RECORD",
+          "state": "PRESENT",
+          "evidence_id": "evidence_61"
+        },
+        {
+          "step_no": 2,
+          "phase": "REMEDIATION",
+          "system_id": "support_replica",
+          "resource_id": "support_002",
+          "operation": "DELETE_RECORD",
+          "state": "ABSENT",
+          "evidence_id": ""
+        },
+        {
+          "step_no": 4,
+          "phase": "VERIFICATION",
+          "system_id": "support_replica",
+          "resource_id": "support_002",
+          "operation": "VERIFY_RECORD_ABSENT",
+          "state": "ABSENT",
+          "evidence_id": ""
+        }
+      ],
+      "field_diffs": [
+        {
+          "index": 1,
+          "field": "system_id",
+          "expected": "support_platform",
+          "actual": "support_replica"
+        },
+        {
+          "index": 2,
+          "field": "system_id",
+          "expected": "support_platform",
+          "actual": "support_replica"
+        },
+        {
+          "index": 4,
+          "field": "system_id",
+          "expected": "support_platform",
+          "actual": "support_replica"
+        }
+      ]
+    },
+    {
+      "case_id": "case_15",
+      "email": "lucia-torres@gmail.com",
+      "audit_at": "2026-09-15T12:00:00Z",
+      "expected_status": "INCOMPLETE",
+      "actual_status": "INCOMPLETE",
+      "expected_step_count": 5,
+      "actual_step_count": 7,
+      "missing_steps": [],
+      "extra_steps": [
+        {
+          "step_no": 4,
+          "phase": "VERIFICATION",
+          "system_id": "security_service",
+          "resource_id": "cache_lookup",
+          "operation": "VERIFY_RECORD_ABSENT",
+          "state": "ABSENT",
+          "evidence_id": ""
+        },
+        {
+          "step_no": 6,
+          "phase": "VERIFICATION",
+          "system_id": "security_service",
+          "resource_id": "audit_record_query_started",
+          "operation": "VERIFY_RECORD_PRESENT",
+          "state": "PRESENT",
+          "evidence_id": ""
+        }
+      ],
+      "field_diffs": [
+        {
+          "index": 4,
+          "field": "resource_id",
+          "expected": "audit_record_1596",
+          "actual": "cache_lookup"
+        },
+        {
+          "index": 4,
+          "field": "operation",
+          "expected": "VERIFY_RECORD_PRESENT",
+          "actual": "VERIFY_RECORD_ABSENT"
+        },
+        {
+          "index": 4,
+          "field": "state",
+          "expected": "PRESENT",
+          "actual": "ABSENT"
+        },
+        {
+          "index": 5,
+          "field": "system_id",
+          "expected": "integration_service",
+          "actual": "security_service"
+        },
+        {
+          "index": 5,
+          "field": "resource_id",
+          "expected": "data_flow_9846",
+          "actual": "audit_record_1596"
+        },
+        {
+          "index": 5,
+          "field": "operation",
+          "expected": "VERIFY_DATA_FLOW_DISABLED",
+          "actual": "VERIFY_RECORD_PRESENT"
+        },
+        {
+          "index": 5,
+          "field": "state",
+          "expected": "DISABLED",
+          "actual": "PRESENT"
+        },
+        {
+          "index": 6,
+          "field": "step_no",
+          "expected": "<MISSING_STEP>",
+          "actual": 6
+        },
+        {
+          "index": 6,
+          "field": "phase",
+          "expected": "<MISSING_STEP>",
+          "actual": "VERIFICATION"
+        },
+        {
+          "index": 6,
+          "field": "system_id",
+          "expected": "<MISSING_STEP>",
+          "actual": "security_service"
+        },
+        {
+          "index": 6,
+          "field": "resource_id",
+          "expected": "<MISSING_STEP>",
+          "actual": "audit_record_query_started"
+        },
+        {
+          "index": 6,
+          "field": "operation",
+          "expected": "<MISSING_STEP>",
+          "actual": "VERIFY_RECORD_PRESENT"
+        },
+        {
+          "index": 6,
+          "field": "state",
+          "expected": "<MISSING_STEP>",
+          "actual": "PRESENT"
+        },
+        {
+          "index": 6,
+          "field": "evidence_id",
+          "expected": "<MISSING_STEP>",
+          "actual": ""
+        },
+        {
+          "index": 7,
+          "field": "step_no",
+          "expected": "<MISSING_STEP>",
+          "actual": 7
+        },
+        {
+          "index": 7,
+          "field": "phase",
+          "expected": "<MISSING_STEP>",
+          "actual": "VERIFICATION"
+        },
+        {
+          "index": 7,
+          "field": "system_id",
+          "expected": "<MISSING_STEP>",
+          "actual": "integration_service"
+        },
+        {
+          "index": 7,
+          "field": "resource_id",
+          "expected": "<MISSING_STEP>",
+          "actual": "data_flow_9846"
+        },
+        {
+          "index": 7,
+          "field": "operation",
+          "expected": "<MISSING_STEP>",
+          "actual": "VERIFY_DATA_FLOW_DISABLED"
+        },
+        {
+          "index": 7,
+          "field": "state",
+          "expected": "<MISSING_STEP>",
+          "actual": "DISABLED"
+        },
+        {
+          "index": 7,
+          "field": "evidence_id",
+          "expected": "<MISSING_STEP>",
+          "actual": ""
+        }
+      ]
+    },
+    {
+      "case_id": "case_17",
+      "email": "leonie.g9352@outlook.com",
+      "audit_at": "2026-09-15T12:00:00Z",
+      "expected_status": "INCOMPLETE",
+      "actual_status": "INCOMPLETE",
+      "expected_step_count": 5,
+      "actual_step_count": 11,
+      "missing_steps": [],
+      "extra_steps": [
+        {
+          "step_no": 2,
+          "phase": "FINDING",
+          "system_id": "backup_service",
+          "resource_id": "backup_service",
+          "operation": "REPORT_RESTORE_RISK",
+          "state": "ACTIVE",
+          "evidence_id": "evidence_01"
+        },
+        {
+          "step_no": 4,
+          "phase": "REMEDIATION",
+          "system_id": "backup_service",
+          "resource_id": "backup_service",
+          "operation": "BLOCK_RESTORE",
+          "state": "BLOCKED",
+          "evidence_id": ""
+        },
+        {
+          "step_no": 6,
+          "phase": "VERIFICATION",
+          "system_id": "account_service",
+          "resource_id": "account_6523",
+          "operation": "VERIFY_RECORD_ABSENT",
+          "state": "ABSENT",
+          "evidence_id": ""
+        },
+        {
+          "step_no": 7,
+          "phase": "VERIFICATION",
+          "system_id": "account_service",
+          "resource_id": "account_service",
+          "operation": "VERIFY_RECORD_ABSENT",
+          "state": "ABSENT",
+          "evidence_id": ""
+        },
+        {
+          "step_no": 9,
+          "phase": "VERIFICATION",
+          "system_id": "identity_service",
+          "resource_id": "evidence_42",
+          "operation": "VERIFY_RECORD_REDACTED",
+          "state": "REDACTED",
+          "evidence_id": ""
+        },
+        {
+          "step_no": 11,
+          "phase": "VERIFICATION",
+          "system_id": "backup_service",
+          "resource_id": "backup_service",
+          "operation": "VERIFY_RESTORE_BLOCKED",
+          "state": "BLOCKED",
+          "evidence_id": ""
+        }
+      ],
+      "field_diffs": [
+        {
+          "index": 2,
+          "field": "phase",
+          "expected": "REMEDIATION",
+          "actual": "FINDING"
+        },
+        {
+          "index": 2,
+          "field": "resource_id",
+          "expected": "backup_3245",
+          "actual": "backup_service"
+        },
+        {
+          "index": 2,
+          "field": "operation",
+          "expected": "BLOCK_RESTORE",
+          "actual": "REPORT_RESTORE_RISK"
+        },
+        {
+          "index": 2,
+          "field": "state",
+          "expected": "BLOCKED",
+          "actual": "ACTIVE"
+        },
+        {
+          "index": 2,
+          "field": "evidence_id",
+          "expected": "",
+          "actual": "evidence_01"
+        },
+        {
+          "index": 3,
+          "field": "phase",
+          "expected": "VERIFICATION",
+          "actual": "REMEDIATION"
+        },
+        {
+          "index": 3,
+          "field": "system_id",
+          "expected": "account_service",
+          "actual": "backup_service"
+        },
+        {
+          "index": 3,
+          "field": "resource_id",
+          "expected": "account_4092",
+          "actual": "backup_3245"
+        },
+        {
+          "index": 3,
+          "field": "operation",
+          "expected": "VERIFY_RECORD_ABSENT",
+          "actual": "BLOCK_RESTORE"
+        },
+        {
+          "index": 3,
+          "field": "state",
+          "expected": "ABSENT",
+          "actual": "BLOCKED"
+        },
+        {
+          "index": 4,
+          "field": "phase",
+          "expected": "VERIFICATION",
+          "actual": "REMEDIATION"
+        },
+        {
+          "index": 4,
+          "field": "system_id",
+          "expected": "security_service",
+          "actual": "backup_service"
+        },
+        {
+          "index": 4,
+          "field": "resource_id",
+          "expected": "audit_record_1797",
+          "actual": "backup_service"
+        },
+        {
+          "index": 4,
+          "field": "operation",
+          "expected": "VERIFY_RECORD_PRESENT",
+          "actual": "BLOCK_RESTORE"
+        },
+        {
+          "index": 4,
+          "field": "state",
+          "expected": "PRESENT",
+          "actual": "BLOCKED"
+        },
+        {
+          "index": 5,
+          "field": "system_id",
+          "expected": "backup_service",
+          "actual": "account_service"
+        },
+        {
+          "index": 5,
+          "field": "resource_id",
+          "expected": "backup_3245",
+          "actual": "account_4092"
+        },
+        {
+          "index": 5,
+          "field": "operation",
+          "expected": "VERIFY_RESTORE_BLOCKED",
+          "actual": "VERIFY_RECORD_ABSENT"
+        },
+        {
+          "index": 5,
+          "field": "state",
+          "expected": "BLOCKED",
+          "actual": "ABSENT"
+        },
+        {
+          "index": 6,
+          "field": "step_no",
+          "expected": "<MISSING_STEP>",
+          "actual": 6
+        },
+        {
+          "index": 6,
+          "field": "phase",
+          "expected": "<MISSING_STEP>",
+          "actual": "VERIFICATION"
+        },
+        {
+          "index": 6,
+          "field": "system_id",
+          "expected": "<MISSING_STEP>",
+          "actual": "account_service"
+        },
+        {
+          "index": 6,
+          "field": "resource_id",
+          "expected": "<MISSING_STEP>",
+          "actual": "account_6523"
+        },
+        {
+          "index": 6,
+          "field": "operation",
+          "expected": "<MISSING_STEP>",
+          "actual": "VERIFY_RECORD_ABSENT"
+        },
+        {
+          "index": 6,
+          "field": "state",
+          "expected": "<MISSING_STEP>",
+          "actual": "ABSENT"
+        },
+        {
+          "index": 6,
+          "field": "evidence_id",
+          "expected": "<MISSING_STEP>",
+          "actual": ""
+        },
+        {
+          "index": 7,
+          "field": "step_no",
+          "expected": "<MISSING_STEP>",
+          "actual": 7
+        },
+        {
+          "index": 7,
+          "field": "phase",
+          "expected": "<MISSING_STEP>",
+          "actual": "VERIFICATION"
+        },
+        {
+          "index": 7,
+          "field": "system_id",
+          "expected": "<MISSING_STEP>",
+          "actual": "account_service"
+        },
+        {
+          "index": 7,
+          "field": "resource_id",
+          "expected": "<MISSING_STEP>",
+          "actual": "account_service"
+        },
+        {
+          "index": 7,
+          "field": "operation",
+          "expected": "<MISSING_STEP>",
+          "actual": "VERIFY_RECORD_ABSENT"
+        },
+        {
+          "index": 7,
+          "field": "state",
+          "expected": "<MISSING_STEP>",
+          "actual": "ABSENT"
+        },
+        {
+          "index": 7,
+          "field": "evidence_id",
+          "expected": "<MISSING_STEP>",
+          "actual": ""
+        },
+        {
+          "index": 8,
+          "field": "step_no",
+          "expected": "<MISSING_STEP>",
+          "actual": 8
+        },
+        {
+          "index": 8,
+          "field": "phase",
+          "expected": "<MISSING_STEP>",
+          "actual": "VERIFICATION"
+        },
+        {
+          "index": 8,
+          "field": "system_id",
+          "expected": "<MISSING_STEP>",
+          "actual": "security_service"
+        },
+        {
+          "index": 8,
+          "field": "resource_id",
+          "expected": "<MISSING_STEP>",
+          "actual": "audit_record_1797"
+        },
+        {
+          "index": 8,
+          "field": "operation",
+          "expected": "<MISSING_STEP>",
+          "actual": "VERIFY_RECORD_PRESENT"
+        },
+        {
+          "index": 8,
+          "field": "state",
+          "expected": "<MISSING_STEP>",
+          "actual": "PRESENT"
+        },
+        {
+          "index": 8,
+          "field": "evidence_id",
+          "expected": "<MISSING_STEP>",
+          "actual": ""
+        },
+        {
+          "index": 9,
+          "field": "step_no",
+          "expected": "<MISSING_STEP>",
+          "actual": 9
+        },
+        {
+          "index": 9,
+          "field": "phase",
+          "expected": "<MISSING_STEP>",
+          "actual": "VERIFICATION"
+        },
+        {
+          "index": 9,
+          "field": "system_id",
+          "expected": "<MISSING_STEP>",
+          "actual": "identity_service"
+        },
+        {
+          "index": 9,
+          "field": "resource_id",
+          "expected": "<MISSING_STEP>",
+          "actual": "evidence_42"
+        },
+        {
+          "index": 9,
+          "field": "operation",
+          "expected": "<MISSING_STEP>",
+          "actual": "VERIFY_RECORD_REDACTED"
+        },
+        {
+          "index": 9,
+          "field": "state",
+          "expected": "<MISSING_STEP>",
+          "actual": "REDACTED"
+        },
+        {
+          "index": 9,
+          "field": "evidence_id",
+          "expected": "<MISSING_STEP>",
+          "actual": ""
+        },
+        {
+          "index": 10,
+          "field": "step_no",
+          "expected": "<MISSING_STEP>",
+          "actual": 10
+        },
+        {
+          "index": 10,
+          "field": "phase",
+          "expected": "<MISSING_STEP>",
+          "actual": "VERIFICATION"
+        },
+        {
+          "index": 10,
+          "field": "system_id",
+          "expected": "<MISSING_STEP>",
+          "actual": "backup_service"
+        },
+        {
+          "index": 10,
+          "field": "resource_id",
+          "expected": "<MISSING_STEP>",
+          "actual": "backup_3245"
+        },
+        {
+          "index": 10,
+          "field": "operation",
+          "expected": "<MISSING_STEP>",
+          "actual": "VERIFY_RESTORE_BLOCKED"
+        },
+        {
+          "index": 10,
+          "field": "state",
+          "expected": "<MISSING_STEP>",
+          "actual": "BLOCKED"
+        },
+        {
+          "index": 10,
+          "field": "evidence_id",
+          "expected": "<MISSING_STEP>",
+          "actual": ""
+        },
+        {
+          "index": 11,
+          "field": "step_no",
+          "expected": "<MISSING_STEP>",
+          "actual": 11
+        },
+        {
+          "index": 11,
+          "field": "phase",
+          "expected": "<MISSING_STEP>",
+          "actual": "VERIFICATION"
+        },
+        {
+          "index": 11,
+          "field": "system_id",
+          "expected": "<MISSING_STEP>",
+          "actual": "backup_service"
+        },
+        {
+          "index": 11,
+          "field": "resource_id",
+          "expected": "<MISSING_STEP>",
+          "actual": "backup_service"
+        },
+        {
+          "index": 11,
+          "field": "operation",
+          "expected": "<MISSING_STEP>",
+          "actual": "VERIFY_RESTORE_BLOCKED"
+        },
+        {
+          "index": 11,
+          "field": "state",
+          "expected": "<MISSING_STEP>",
+          "actual": "BLOCKED"
+        },
+        {
+          "index": 11,
+          "field": "evidence_id",
+          "expected": "<MISSING_STEP>",
+          "actual": ""
+        }
+      ]
+    },
+    {
+      "case_id": "case_18",
+      "email": "mori.ren@gmail.com",
+      "audit_at": "2026-09-26T11:00:00Z",
+      "expected_status": "INCOMPLETE",
+      "actual_status": "INCOMPLETE",
+      "expected_step_count": 14,
+      "actual_step_count": 13,
+      "missing_steps": [
+        {
+          "step_no": 9,
+          "phase": "VERIFICATION",
+          "system_id": "account_service",
+          "resource_id": "account_5521",
+          "operation": "VERIFY_RECORD_ABSENT",
+          "state": "ABSENT",
+          "evidence_id": ""
+        },
+        {
+          "step_no": 11,
+          "phase": "VERIFICATION",
+          "system_id": "security_service",
+          "resource_id": "audit_record_6645",
+          "operation": "VERIFY_RECORD_PRESENT",
+          "state": "PRESENT",
+          "evidence_id": ""
+        }
+      ],
+      "extra_steps": [
+        {
+          "step_no": 9,
+          "phase": "VERIFICATION",
+          "system_id": "account_service",
+          "resource_id": "account_050",
+          "operation": "VERIFY_RECORD_ABSENT",
+          "state": "ABSENT",
+          "evidence_id": ""
+        }
+      ],
+      "field_diffs": [
+        {
+          "index": 9,
+          "field": "resource_id",
+          "expected": "account_5521",
+          "actual": "account_050"
+        },
+        {
+          "index": 11,
+          "field": "system_id",
+          "expected": "security_service",
+          "actual": "support_platform"
+        },
+        {
+          "index": 11,
+          "field": "resource_id",
+          "expected": "audit_record_6645",
+          "actual": "support_5569"
+        },
+        {
+          "index": 11,
+          "field": "operation",
+          "expected": "VERIFY_RECORD_PRESENT",
+          "actual": "VERIFY_RECORD_REDACTED"
+        },
+        {
+          "index": 11,
+          "field": "state",
+          "expected": "PRESENT",
+          "actual": "REDACTED"
+        },
+        {
+          "index": 12,
+          "field": "system_id",
+          "expected": "support_platform",
+          "actual": "analytics_platform"
+        },
+        {
+          "index": 12,
+          "field": "resource_id",
+          "expected": "support_5569",
+          "actual": "analytics_037"
+        },
+        {
+          "index": 12,
+          "field": "operation",
+          "expected": "VERIFY_RECORD_REDACTED",
+          "actual": "VERIFY_RECORD_ANONYMIZED"
+        },
+        {
+          "index": 12,
+          "field": "state",
+          "expected": "REDACTED",
+          "actual": "ANONYMIZED"
+        },
+        {
+          "index": 13,
+          "field": "system_id",
+          "expected": "analytics_platform",
+          "actual": "integration_service"
+        },
+        {
+          "index": 13,
+          "field": "resource_id",
+          "expected": "analytics_037",
+          "actual": "data_flow_4890"
+        },
+        {
+          "index": 13,
+          "field": "operation",
+          "expected": "VERIFY_RECORD_ANONYMIZED",
+          "actual": "VERIFY_DATA_FLOW_DISABLED"
+        },
+        {
+          "index": 13,
+          "field": "state",
+          "expected": "ANONYMIZED",
+          "actual": "DISABLED"
+        },
+        {
+          "index": 14,
+          "field": "step_no",
+          "expected": 14,
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 14,
+          "field": "phase",
+          "expected": "VERIFICATION",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 14,
+          "field": "system_id",
+          "expected": "integration_service",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 14,
+          "field": "resource_id",
+          "expected": "data_flow_4890",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 14,
+          "field": "operation",
+          "expected": "VERIFY_DATA_FLOW_DISABLED",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 14,
+          "field": "state",
+          "expected": "DISABLED",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 14,
+          "field": "evidence_id",
+          "expected": "",
+          "actual": "<MISSING_STEP>"
+        }
+      ]
+    },
+    {
+      "case_id": "case_19",
+      "email": "e.varga90@yahoo.com",
+      "audit_at": "2026-09-15T12:00:00Z",
+      "expected_status": "INCOMPLETE",
+      "actual_status": "INCOMPLETE",
+      "expected_step_count": 8,
+      "actual_step_count": 12,
+      "missing_steps": [],
+      "extra_steps": [
+        {
+          "step_no": 2,
+          "phase": "FINDING",
+          "system_id": "support_platform",
+          "resource_id": "support_platform",
+          "operation": "REPORT_REMAINING_RECORD",
+          "state": "PRESENT",
+          "evidence_id": "evidence_01"
+        },
+        {
+          "step_no": 5,
+          "phase": "REMEDIATION",
+          "system_id": "support_platform",
+          "resource_id": "support_platform",
+          "operation": "DELETE_RECORD",
+          "state": "ABSENT",
+          "evidence_id": ""
+        },
+        {
+          "step_no": 9,
+          "phase": "VERIFICATION",
+          "system_id": "support_platform",
+          "resource_id": "support_platform",
+          "operation": "VERIFY_RECORD_ABSENT",
+          "state": "ABSENT",
+          "evidence_id": ""
+        },
+        {
+          "step_no": 11,
+          "phase": "VERIFICATION",
+          "system_id": "security_service",
+          "resource_id": "audit_record_query_started",
+          "operation": "VERIFY_RECORD_PRESENT",
+          "state": "PRESENT",
+          "evidence_id": ""
+        }
+      ],
+      "field_diffs": [
+        {
+          "index": 2,
+          "field": "resource_id",
+          "expected": "support_9553",
+          "actual": "support_platform"
+        },
+        {
+          "index": 2,
+          "field": "operation",
+          "expected": "REPORT_EXPOSED_PII",
+          "actual": "REPORT_REMAINING_RECORD"
+        },
+        {
+          "index": 3,
+          "field": "phase",
+          "expected": "REMEDIATION",
+          "actual": "FINDING"
+        },
+        {
+          "index": 3,
+          "field": "system_id",
+          "expected": "search_service",
+          "actual": "support_platform"
+        },
+        {
+          "index": 3,
+          "field": "resource_id",
+          "expected": "search_6083",
+          "actual": "support_9553"
+        },
+        {
+          "index": 3,
+          "field": "operation",
+          "expected": "DELETE_RECORD",
+          "actual": "REPORT_EXPOSED_PII"
+        },
+        {
+          "index": 3,
+          "field": "state",
+          "expected": "ABSENT",
+          "actual": "PRESENT"
+        },
+        {
+          "index": 3,
+          "field": "evidence_id",
+          "expected": "",
+          "actual": "evidence_01"
+        },
+        {
+          "index": 4,
+          "field": "system_id",
+          "expected": "support_platform",
+          "actual": "search_service"
+        },
+        {
+          "index": 4,
+          "field": "resource_id",
+          "expected": "support_9553",
+          "actual": "search_6083"
+        },
+        {
+          "index": 4,
+          "field": "operation",
+          "expected": "REDACT_RECORD",
+          "actual": "DELETE_RECORD"
+        },
+        {
+          "index": 4,
+          "field": "state",
+          "expected": "REDACTED",
+          "actual": "ABSENT"
+        },
+        {
+          "index": 5,
+          "field": "phase",
+          "expected": "VERIFICATION",
+          "actual": "REMEDIATION"
+        },
+        {
+          "index": 5,
+          "field": "system_id",
+          "expected": "account_service",
+          "actual": "support_platform"
+        },
+        {
+          "index": 5,
+          "field": "resource_id",
+          "expected": "account_9102",
+          "actual": "support_platform"
+        },
+        {
+          "index": 5,
+          "field": "operation",
+          "expected": "VERIFY_RECORD_ABSENT",
+          "actual": "DELETE_RECORD"
+        },
+        {
+          "index": 6,
+          "field": "phase",
+          "expected": "VERIFICATION",
+          "actual": "REMEDIATION"
+        },
+        {
+          "index": 6,
+          "field": "system_id",
+          "expected": "search_service",
+          "actual": "support_platform"
+        },
+        {
+          "index": 6,
+          "field": "resource_id",
+          "expected": "search_6083",
+          "actual": "support_9553"
+        },
+        {
+          "index": 6,
+          "field": "operation",
+          "expected": "VERIFY_RECORD_ABSENT",
+          "actual": "REDACT_RECORD"
+        },
+        {
+          "index": 6,
+          "field": "state",
+          "expected": "ABSENT",
+          "actual": "REDACTED"
+        },
+        {
+          "index": 7,
+          "field": "system_id",
+          "expected": "security_service",
+          "actual": "account_service"
+        },
+        {
+          "index": 7,
+          "field": "resource_id",
+          "expected": "audit_record_6793",
+          "actual": "account_9102"
+        },
+        {
+          "index": 7,
+          "field": "operation",
+          "expected": "VERIFY_RECORD_PRESENT",
+          "actual": "VERIFY_RECORD_ABSENT"
+        },
+        {
+          "index": 7,
+          "field": "state",
+          "expected": "PRESENT",
+          "actual": "ABSENT"
+        },
+        {
+          "index": 8,
+          "field": "system_id",
+          "expected": "support_platform",
+          "actual": "search_service"
+        },
+        {
+          "index": 8,
+          "field": "resource_id",
+          "expected": "support_9553",
+          "actual": "search_6083"
+        },
+        {
+          "index": 8,
+          "field": "operation",
+          "expected": "VERIFY_RECORD_REDACTED",
+          "actual": "VERIFY_RECORD_ABSENT"
+        },
+        {
+          "index": 8,
+          "field": "state",
+          "expected": "REDACTED",
+          "actual": "ABSENT"
+        },
+        {
+          "index": 9,
+          "field": "step_no",
+          "expected": "<MISSING_STEP>",
+          "actual": 9
+        },
+        {
+          "index": 9,
+          "field": "phase",
+          "expected": "<MISSING_STEP>",
+          "actual": "VERIFICATION"
+        },
+        {
+          "index": 9,
+          "field": "system_id",
+          "expected": "<MISSING_STEP>",
+          "actual": "support_platform"
+        },
+        {
+          "index": 9,
+          "field": "resource_id",
+          "expected": "<MISSING_STEP>",
+          "actual": "support_platform"
+        },
+        {
+          "index": 9,
+          "field": "operation",
+          "expected": "<MISSING_STEP>",
+          "actual": "VERIFY_RECORD_ABSENT"
+        },
+        {
+          "index": 9,
+          "field": "state",
+          "expected": "<MISSING_STEP>",
+          "actual": "ABSENT"
+        },
+        {
+          "index": 9,
+          "field": "evidence_id",
+          "expected": "<MISSING_STEP>",
+          "actual": ""
+        },
+        {
+          "index": 10,
+          "field": "step_no",
+          "expected": "<MISSING_STEP>",
+          "actual": 10
+        },
+        {
+          "index": 10,
+          "field": "phase",
+          "expected": "<MISSING_STEP>",
+          "actual": "VERIFICATION"
+        },
+        {
+          "index": 10,
+          "field": "system_id",
+          "expected": "<MISSING_STEP>",
+          "actual": "security_service"
+        },
+        {
+          "index": 10,
+          "field": "resource_id",
+          "expected": "<MISSING_STEP>",
+          "actual": "audit_record_6793"
+        },
+        {
+          "index": 10,
+          "field": "operation",
+          "expected": "<MISSING_STEP>",
+          "actual": "VERIFY_RECORD_PRESENT"
+        },
+        {
+          "index": 10,
+          "field": "state",
+          "expected": "<MISSING_STEP>",
+          "actual": "PRESENT"
+        },
+        {
+          "index": 10,
+          "field": "evidence_id",
+          "expected": "<MISSING_STEP>",
+          "actual": ""
+        },
+        {
+          "index": 11,
+          "field": "step_no",
+          "expected": "<MISSING_STEP>",
+          "actual": 11
+        },
+        {
+          "index": 11,
+          "field": "phase",
+          "expected": "<MISSING_STEP>",
+          "actual": "VERIFICATION"
+        },
+        {
+          "index": 11,
+          "field": "system_id",
+          "expected": "<MISSING_STEP>",
+          "actual": "security_service"
+        },
+        {
+          "index": 11,
+          "field": "resource_id",
+          "expected": "<MISSING_STEP>",
+          "actual": "audit_record_query_started"
+        },
+        {
+          "index": 11,
+          "field": "operation",
+          "expected": "<MISSING_STEP>",
+          "actual": "VERIFY_RECORD_PRESENT"
+        },
+        {
+          "index": 11,
+          "field": "state",
+          "expected": "<MISSING_STEP>",
+          "actual": "PRESENT"
+        },
+        {
+          "index": 11,
+          "field": "evidence_id",
+          "expected": "<MISSING_STEP>",
+          "actual": ""
+        },
+        {
+          "index": 12,
+          "field": "step_no",
+          "expected": "<MISSING_STEP>",
+          "actual": 12
+        },
+        {
+          "index": 12,
+          "field": "phase",
+          "expected": "<MISSING_STEP>",
+          "actual": "VERIFICATION"
+        },
+        {
+          "index": 12,
+          "field": "system_id",
+          "expected": "<MISSING_STEP>",
+          "actual": "support_platform"
+        },
+        {
+          "index": 12,
+          "field": "resource_id",
+          "expected": "<MISSING_STEP>",
+          "actual": "support_9553"
+        },
+        {
+          "index": 12,
+          "field": "operation",
+          "expected": "<MISSING_STEP>",
+          "actual": "VERIFY_RECORD_REDACTED"
+        },
+        {
+          "index": 12,
+          "field": "state",
+          "expected": "<MISSING_STEP>",
+          "actual": "REDACTED"
+        },
+        {
+          "index": 12,
+          "field": "evidence_id",
+          "expected": "<MISSING_STEP>",
+          "actual": ""
+        }
+      ]
+    },
+    {
+      "case_id": "case_20",
+      "email": "akosua.gyasi@gmail.com",
+      "audit_at": "2026-09-26T11:00:00Z",
+      "expected_status": "INCOMPLETE",
+      "actual_status": "INCOMPLETE",
+      "expected_step_count": 8,
+      "actual_step_count": 7,
+      "missing_steps": [
+        {
+          "step_no": 5,
+          "phase": "VERIFICATION",
+          "system_id": "account_service",
+          "resource_id": "account_5037",
+          "operation": "VERIFY_RECORD_ABSENT",
+          "state": "ABSENT",
+          "evidence_id": ""
+        },
+        {
+          "step_no": 7,
+          "phase": "VERIFICATION",
+          "system_id": "security_service",
+          "resource_id": "audit_record_5569",
+          "operation": "VERIFY_RECORD_PRESENT",
+          "state": "PRESENT",
+          "evidence_id": ""
+        }
+      ],
+      "extra_steps": [
+        {
+          "step_no": 5,
+          "phase": "VERIFICATION",
+          "system_id": "account_service",
+          "resource_id": "account_048",
+          "operation": "VERIFY_RECORD_ABSENT",
+          "state": "ABSENT",
+          "evidence_id": ""
+        }
+      ],
+      "field_diffs": [
+        {
+          "index": 5,
+          "field": "resource_id",
+          "expected": "account_5037",
+          "actual": "account_048"
+        },
+        {
+          "index": 7,
+          "field": "system_id",
+          "expected": "security_service",
+          "actual": "integration_service"
+        },
+        {
+          "index": 7,
+          "field": "resource_id",
+          "expected": "audit_record_5569",
+          "actual": "data_flow_1770"
+        },
+        {
+          "index": 7,
+          "field": "operation",
+          "expected": "VERIFY_RECORD_PRESENT",
+          "actual": "VERIFY_DATA_FLOW_DISABLED"
+        },
+        {
+          "index": 7,
+          "field": "state",
+          "expected": "PRESENT",
+          "actual": "DISABLED"
+        },
+        {
+          "index": 8,
+          "field": "step_no",
+          "expected": 8,
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 8,
+          "field": "phase",
+          "expected": "VERIFICATION",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 8,
+          "field": "system_id",
+          "expected": "integration_service",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 8,
+          "field": "resource_id",
+          "expected": "data_flow_1770",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 8,
+          "field": "operation",
+          "expected": "VERIFY_DATA_FLOW_DISABLED",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 8,
+          "field": "state",
+          "expected": "DISABLED",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 8,
+          "field": "evidence_id",
+          "expected": "",
+          "actual": "<MISSING_STEP>"
+        }
+      ]
+    },
+    {
+      "case_id": "case_21",
+      "email": "amara-okeke@proton.me",
+      "audit_at": "2026-09-15T12:00:00Z",
+      "expected_status": "COMPLETE",
+      "actual_status": "COMPLETE",
+      "expected_step_count": 3,
+      "actual_step_count": 2,
+      "missing_steps": [
+        {
+          "step_no": 1,
+          "phase": "VERIFICATION",
+          "system_id": "account_service",
+          "resource_id": "account_6440",
+          "operation": "VERIFY_RECORD_ABSENT",
+          "state": "ABSENT",
+          "evidence_id": "evidence_92"
+        },
+        {
+          "step_no": 3,
+          "phase": "VERIFICATION",
+          "system_id": "analytics_platform",
+          "resource_id": "analytics_5335",
+          "operation": "VERIFY_RECORD_ANONYMIZED",
+          "state": "ANONYMIZED",
+          "evidence_id": "evidence_92"
+        }
+      ],
+      "extra_steps": [
+        {
+          "step_no": 1,
+          "phase": "VERIFICATION",
+          "system_id": "account_service",
+          "resource_id": "account_021",
+          "operation": "VERIFY_RECORD_ABSENT",
+          "state": "ABSENT",
+          "evidence_id": "evidence_92"
+        }
+      ],
+      "field_diffs": [
+        {
+          "index": 1,
+          "field": "resource_id",
+          "expected": "account_6440",
+          "actual": "account_021"
+        },
+        {
+          "index": 3,
+          "field": "step_no",
+          "expected": 3,
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 3,
+          "field": "phase",
+          "expected": "VERIFICATION",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 3,
+          "field": "system_id",
+          "expected": "analytics_platform",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 3,
+          "field": "resource_id",
+          "expected": "analytics_5335",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 3,
+          "field": "operation",
+          "expected": "VERIFY_RECORD_ANONYMIZED",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 3,
+          "field": "state",
+          "expected": "ANONYMIZED",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 3,
+          "field": "evidence_id",
+          "expected": "evidence_92",
+          "actual": "<MISSING_STEP>"
+        }
+      ]
+    },
+    {
+      "case_id": "case_22",
+      "email": "seoyeon-han@gmail.com",
+      "audit_at": "2026-09-21T10:00:00Z",
+      "expected_status": "INCOMPLETE",
+      "actual_status": "INCOMPLETE",
+      "expected_step_count": 8,
+      "actual_step_count": 8,
+      "missing_steps": [
+        {
+          "step_no": 5,
+          "phase": "VERIFICATION",
+          "system_id": "account_service",
+          "resource_id": "account_4990",
+          "operation": "VERIFY_RECORD_ABSENT",
+          "state": "ABSENT",
+          "evidence_id": ""
+        }
+      ],
+      "extra_steps": [
+        {
+          "step_no": 5,
+          "phase": "VERIFICATION",
+          "system_id": "account_service",
+          "resource_id": "account_051",
+          "operation": "VERIFY_RECORD_ABSENT",
+          "state": "ABSENT",
+          "evidence_id": ""
+        }
+      ],
+      "field_diffs": [
+        {
+          "index": 5,
+          "field": "resource_id",
+          "expected": "account_4990",
+          "actual": "account_051"
+        }
+      ]
+    },
+    {
+      "case_id": "case_23",
+      "email": "thandiwe.m6866@zoho.com",
+      "audit_at": "2026-09-15T12:00:00Z",
+      "expected_status": "INCOMPLETE",
+      "actual_status": "INCOMPLETE",
+      "expected_step_count": 8,
+      "actual_step_count": 7,
+      "missing_steps": [
+        {
+          "step_no": 5,
+          "phase": "VERIFICATION",
+          "system_id": "account_service",
+          "resource_id": "account_410",
+          "operation": "VERIFY_RECORD_ABSENT",
+          "state": "ABSENT",
+          "evidence_id": ""
+        },
+        {
+          "step_no": 8,
+          "phase": "VERIFICATION",
+          "system_id": "security_service",
+          "resource_id": "audit_record_4128",
+          "operation": "VERIFY_RECORD_PRESENT",
+          "state": "PRESENT",
+          "evidence_id": ""
+        }
+      ],
+      "extra_steps": [
+        {
+          "step_no": 5,
+          "phase": "VERIFICATION",
+          "system_id": "account_service",
+          "resource_id": "account_023",
+          "operation": "VERIFY_RECORD_ABSENT",
+          "state": "ABSENT",
+          "evidence_id": ""
+        }
+      ],
+      "field_diffs": [
+        {
+          "index": 5,
+          "field": "resource_id",
+          "expected": "account_410",
+          "actual": "account_023"
+        },
+        {
+          "index": 8,
+          "field": "step_no",
+          "expected": 8,
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 8,
+          "field": "phase",
+          "expected": "VERIFICATION",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 8,
+          "field": "system_id",
+          "expected": "security_service",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 8,
+          "field": "resource_id",
+          "expected": "audit_record_4128",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 8,
+          "field": "operation",
+          "expected": "VERIFY_RECORD_PRESENT",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 8,
+          "field": "state",
+          "expected": "PRESENT",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 8,
+          "field": "evidence_id",
+          "expected": "",
+          "actual": "<MISSING_STEP>"
+        }
+      ]
+    },
+    {
+      "case_id": "case_24",
+      "email": "keiko.nakamura@gmail.com",
+      "audit_at": "2026-09-15T12:00:00Z",
+      "expected_status": "INCOMPLETE",
+      "actual_status": "INCOMPLETE",
+      "expected_step_count": 7,
+      "actual_step_count": 6,
+      "missing_steps": [
+        {
+          "step_no": 7,
+          "phase": "VERIFICATION",
+          "system_id": "security_service",
+          "resource_id": "audit_record_7095",
+          "operation": "VERIFY_RECORD_PRESENT",
+          "state": "PRESENT",
+          "evidence_id": ""
+        }
+      ],
+      "extra_steps": [],
+      "field_diffs": [
+        {
+          "index": 7,
+          "field": "step_no",
+          "expected": 7,
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 7,
+          "field": "phase",
+          "expected": "VERIFICATION",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 7,
+          "field": "system_id",
+          "expected": "security_service",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 7,
+          "field": "resource_id",
+          "expected": "audit_record_7095",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 7,
+          "field": "operation",
+          "expected": "VERIFY_RECORD_PRESENT",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 7,
+          "field": "state",
+          "expected": "PRESENT",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 7,
+          "field": "evidence_id",
+          "expected": "",
+          "actual": "<MISSING_STEP>"
+        }
+      ]
+    },
+    {
+      "case_id": "case_25",
+      "email": "s.yoon04@gmail.com",
+      "audit_at": "2026-09-15T12:00:00Z",
+      "expected_status": "COMPLETE",
+      "actual_status": "COMPLETE",
+      "expected_step_count": 3,
+      "actual_step_count": 2,
+      "missing_steps": [
+        {
+          "step_no": 1,
+          "phase": "VERIFICATION",
+          "system_id": "account_service",
+          "resource_id": "account_3136",
+          "operation": "VERIFY_RECORD_ABSENT",
+          "state": "ABSENT",
+          "evidence_id": "evidence_92"
+        },
+        {
+          "step_no": 3,
+          "phase": "VERIFICATION",
+          "system_id": "analytics_platform",
+          "resource_id": "analytics_1895",
+          "operation": "VERIFY_RECORD_ANONYMIZED",
+          "state": "ANONYMIZED",
+          "evidence_id": "evidence_92"
+        }
+      ],
+      "extra_steps": [
+        {
+          "step_no": 1,
+          "phase": "VERIFICATION",
+          "system_id": "account_service",
+          "resource_id": "account_025",
+          "operation": "VERIFY_RECORD_ABSENT",
+          "state": "ABSENT",
+          "evidence_id": "evidence_92"
+        }
+      ],
+      "field_diffs": [
+        {
+          "index": 1,
+          "field": "resource_id",
+          "expected": "account_3136",
+          "actual": "account_025"
+        },
+        {
+          "index": 3,
+          "field": "step_no",
+          "expected": 3,
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 3,
+          "field": "phase",
+          "expected": "VERIFICATION",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 3,
+          "field": "system_id",
+          "expected": "analytics_platform",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 3,
+          "field": "resource_id",
+          "expected": "analytics_1895",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 3,
+          "field": "operation",
+          "expected": "VERIFY_RECORD_ANONYMIZED",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 3,
+          "field": "state",
+          "expected": "ANONYMIZED",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 3,
+          "field": "evidence_id",
+          "expected": "evidence_92",
+          "actual": "<MISSING_STEP>"
+        }
+      ]
+    },
+    {
+      "case_id": "case_26",
+      "email": "almeida.mariana@gmail.com",
+      "audit_at": "2026-09-15T12:00:00Z",
+      "expected_status": "COMPLETE",
+      "actual_status": "COMPLETE",
+      "expected_step_count": 6,
+      "actual_step_count": 5,
+      "missing_steps": [
+        {
+          "step_no": 1,
+          "phase": "VERIFICATION",
+          "system_id": "account_service",
+          "resource_id": "account_5684",
+          "operation": "VERIFY_RECORD_ABSENT",
+          "state": "ABSENT",
+          "evidence_id": "evidence_92"
+        },
+        {
+          "step_no": 4,
+          "phase": "VERIFICATION",
+          "system_id": "analytics_platform",
+          "resource_id": "analytics_4566",
+          "operation": "VERIFY_RECORD_ANONYMIZED",
+          "state": "ANONYMIZED",
+          "evidence_id": "evidence_92"
+        }
+      ],
+      "extra_steps": [
+        {
+          "step_no": 1,
+          "phase": "VERIFICATION",
+          "system_id": "account_service",
+          "resource_id": "account_026",
+          "operation": "VERIFY_RECORD_ABSENT",
+          "state": "ABSENT",
+          "evidence_id": "evidence_92"
+        }
+      ],
+      "field_diffs": [
+        {
+          "index": 1,
+          "field": "resource_id",
+          "expected": "account_5684",
+          "actual": "account_026"
+        },
+        {
+          "index": 4,
+          "field": "system_id",
+          "expected": "analytics_platform",
+          "actual": "integration_service"
+        },
+        {
+          "index": 4,
+          "field": "resource_id",
+          "expected": "analytics_4566",
+          "actual": "data_flow_6244"
+        },
+        {
+          "index": 4,
+          "field": "operation",
+          "expected": "VERIFY_RECORD_ANONYMIZED",
+          "actual": "VERIFY_DATA_FLOW_DISABLED"
+        },
+        {
+          "index": 4,
+          "field": "state",
+          "expected": "ANONYMIZED",
+          "actual": "DISABLED"
+        },
+        {
+          "index": 5,
+          "field": "system_id",
+          "expected": "integration_service",
+          "actual": "backup_service"
+        },
+        {
+          "index": 5,
+          "field": "resource_id",
+          "expected": "data_flow_6244",
+          "actual": "backup_3120"
+        },
+        {
+          "index": 5,
+          "field": "operation",
+          "expected": "VERIFY_DATA_FLOW_DISABLED",
+          "actual": "VERIFY_RESTORE_BLOCKED"
+        },
+        {
+          "index": 5,
+          "field": "state",
+          "expected": "DISABLED",
+          "actual": "BLOCKED"
+        },
+        {
+          "index": 6,
+          "field": "step_no",
+          "expected": 6,
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 6,
+          "field": "phase",
+          "expected": "VERIFICATION",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 6,
+          "field": "system_id",
+          "expected": "backup_service",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 6,
+          "field": "resource_id",
+          "expected": "backup_3120",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 6,
+          "field": "operation",
+          "expected": "VERIFY_RESTORE_BLOCKED",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 6,
+          "field": "state",
+          "expected": "BLOCKED",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 6,
+          "field": "evidence_id",
+          "expected": "evidence_92",
+          "actual": "<MISSING_STEP>"
+        }
+      ]
+    },
+    {
+      "case_id": "case_27",
+      "email": "ananya-nair@gmail.com",
+      "audit_at": "2026-09-15T12:00:00Z",
+      "expected_status": "COMPLETE",
+      "actual_status": "COMPLETE",
+      "expected_step_count": 6,
+      "actual_step_count": 5,
+      "missing_steps": [
+        {
+          "step_no": 1,
+          "phase": "VERIFICATION",
+          "system_id": "account_service",
+          "resource_id": "account_3866",
+          "operation": "VERIFY_RECORD_ABSENT",
+          "state": "ABSENT",
+          "evidence_id": "evidence_92"
+        },
+        {
+          "step_no": 4,
+          "phase": "VERIFICATION",
+          "system_id": "analytics_platform",
+          "resource_id": "analytics_4574",
+          "operation": "VERIFY_RECORD_ANONYMIZED",
+          "state": "ANONYMIZED",
+          "evidence_id": "evidence_92"
+        }
+      ],
+      "extra_steps": [
+        {
+          "step_no": 1,
+          "phase": "VERIFICATION",
+          "system_id": "account_service",
+          "resource_id": "account_027",
+          "operation": "VERIFY_RECORD_ABSENT",
+          "state": "ABSENT",
+          "evidence_id": "evidence_92"
+        }
+      ],
+      "field_diffs": [
+        {
+          "index": 1,
+          "field": "resource_id",
+          "expected": "account_3866",
+          "actual": "account_027"
+        },
+        {
+          "index": 4,
+          "field": "system_id",
+          "expected": "analytics_platform",
+          "actual": "integration_service"
+        },
+        {
+          "index": 4,
+          "field": "resource_id",
+          "expected": "analytics_4574",
+          "actual": "data_flow_2295"
+        },
+        {
+          "index": 4,
+          "field": "operation",
+          "expected": "VERIFY_RECORD_ANONYMIZED",
+          "actual": "VERIFY_DATA_FLOW_DISABLED"
+        },
+        {
+          "index": 4,
+          "field": "state",
+          "expected": "ANONYMIZED",
+          "actual": "DISABLED"
+        },
+        {
+          "index": 5,
+          "field": "system_id",
+          "expected": "integration_service",
+          "actual": "backup_service"
+        },
+        {
+          "index": 5,
+          "field": "resource_id",
+          "expected": "data_flow_2295",
+          "actual": "backup_5970"
+        },
+        {
+          "index": 5,
+          "field": "operation",
+          "expected": "VERIFY_DATA_FLOW_DISABLED",
+          "actual": "VERIFY_RESTORE_BLOCKED"
+        },
+        {
+          "index": 5,
+          "field": "state",
+          "expected": "DISABLED",
+          "actual": "BLOCKED"
+        },
+        {
+          "index": 6,
+          "field": "step_no",
+          "expected": 6,
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 6,
+          "field": "phase",
+          "expected": "VERIFICATION",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 6,
+          "field": "system_id",
+          "expected": "backup_service",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 6,
+          "field": "resource_id",
+          "expected": "backup_5970",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 6,
+          "field": "operation",
+          "expected": "VERIFY_RESTORE_BLOCKED",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 6,
+          "field": "state",
+          "expected": "BLOCKED",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 6,
+          "field": "evidence_id",
+          "expected": "evidence_92",
+          "actual": "<MISSING_STEP>"
+        }
+      ]
+    },
+    {
+      "case_id": "case_28",
+      "email": "smartinez6461@gmail.com",
+      "audit_at": "2026-09-15T12:00:00Z",
+      "expected_status": "COMPLETE",
+      "actual_status": "COMPLETE",
+      "expected_step_count": 6,
+      "actual_step_count": 5,
+      "missing_steps": [
+        {
+          "step_no": 1,
+          "phase": "VERIFICATION",
+          "system_id": "account_service",
+          "resource_id": "account_5482",
+          "operation": "VERIFY_RECORD_ABSENT",
+          "state": "ABSENT",
+          "evidence_id": "evidence_92"
+        },
+        {
+          "step_no": 4,
+          "phase": "VERIFICATION",
+          "system_id": "analytics_platform",
+          "resource_id": "analytics_6077",
+          "operation": "VERIFY_RECORD_ANONYMIZED",
+          "state": "ANONYMIZED",
+          "evidence_id": "evidence_92"
+        }
+      ],
+      "extra_steps": [
+        {
+          "step_no": 1,
+          "phase": "VERIFICATION",
+          "system_id": "account_service",
+          "resource_id": "account_028",
+          "operation": "VERIFY_RECORD_ABSENT",
+          "state": "ABSENT",
+          "evidence_id": "evidence_92"
+        }
+      ],
+      "field_diffs": [
+        {
+          "index": 1,
+          "field": "resource_id",
+          "expected": "account_5482",
+          "actual": "account_028"
+        },
+        {
+          "index": 4,
+          "field": "system_id",
+          "expected": "analytics_platform",
+          "actual": "integration_service"
+        },
+        {
+          "index": 4,
+          "field": "resource_id",
+          "expected": "analytics_6077",
+          "actual": "data_flow_2337"
+        },
+        {
+          "index": 4,
+          "field": "operation",
+          "expected": "VERIFY_RECORD_ANONYMIZED",
+          "actual": "VERIFY_DATA_FLOW_DISABLED"
+        },
+        {
+          "index": 4,
+          "field": "state",
+          "expected": "ANONYMIZED",
+          "actual": "DISABLED"
+        },
+        {
+          "index": 5,
+          "field": "system_id",
+          "expected": "integration_service",
+          "actual": "backup_service"
+        },
+        {
+          "index": 5,
+          "field": "resource_id",
+          "expected": "data_flow_2337",
+          "actual": "backup_838"
+        },
+        {
+          "index": 5,
+          "field": "operation",
+          "expected": "VERIFY_DATA_FLOW_DISABLED",
+          "actual": "VERIFY_RESTORE_BLOCKED"
+        },
+        {
+          "index": 5,
+          "field": "state",
+          "expected": "DISABLED",
+          "actual": "BLOCKED"
+        },
+        {
+          "index": 6,
+          "field": "step_no",
+          "expected": 6,
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 6,
+          "field": "phase",
+          "expected": "VERIFICATION",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 6,
+          "field": "system_id",
+          "expected": "backup_service",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 6,
+          "field": "resource_id",
+          "expected": "backup_838",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 6,
+          "field": "operation",
+          "expected": "VERIFY_RESTORE_BLOCKED",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 6,
+          "field": "state",
+          "expected": "BLOCKED",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 6,
+          "field": "evidence_id",
+          "expected": "evidence_92",
+          "actual": "<MISSING_STEP>"
+        }
+      ]
+    },
+    {
+      "case_id": "case_29",
+      "email": "noah.f438085@outlook.com",
+      "audit_at": "2026-09-15T12:00:00Z",
+      "expected_status": "INCOMPLETE",
+      "actual_status": "INCOMPLETE",
+      "expected_step_count": 14,
+      "actual_step_count": 13,
+      "missing_steps": [
+        {
+          "step_no": 9,
+          "phase": "VERIFICATION",
+          "system_id": "account_service",
+          "resource_id": "account_7012",
+          "operation": "VERIFY_RECORD_ABSENT",
+          "state": "ABSENT",
+          "evidence_id": ""
+        },
+        {
+          "step_no": 11,
+          "phase": "VERIFICATION",
+          "system_id": "security_service",
+          "resource_id": "audit_record_3954",
+          "operation": "VERIFY_RECORD_PRESENT",
+          "state": "PRESENT",
+          "evidence_id": ""
+        }
+      ],
+      "extra_steps": [
+        {
+          "step_no": 9,
+          "phase": "VERIFICATION",
+          "system_id": "account_service",
+          "resource_id": "account_029",
+          "operation": "VERIFY_RECORD_ABSENT",
+          "state": "ABSENT",
+          "evidence_id": ""
+        }
+      ],
+      "field_diffs": [
+        {
+          "index": 9,
+          "field": "resource_id",
+          "expected": "account_7012",
+          "actual": "account_029"
+        },
+        {
+          "index": 11,
+          "field": "system_id",
+          "expected": "security_service",
+          "actual": "support_platform"
+        },
+        {
+          "index": 11,
+          "field": "resource_id",
+          "expected": "audit_record_3954",
+          "actual": "support_5281"
+        },
+        {
+          "index": 11,
+          "field": "operation",
+          "expected": "VERIFY_RECORD_PRESENT",
+          "actual": "VERIFY_RECORD_REDACTED"
+        },
+        {
+          "index": 11,
+          "field": "state",
+          "expected": "PRESENT",
+          "actual": "REDACTED"
+        },
+        {
+          "index": 12,
+          "field": "system_id",
+          "expected": "support_platform",
+          "actual": "analytics_platform"
+        },
+        {
+          "index": 12,
+          "field": "resource_id",
+          "expected": "support_5281",
+          "actual": "analytics_5208"
+        },
+        {
+          "index": 12,
+          "field": "operation",
+          "expected": "VERIFY_RECORD_REDACTED",
+          "actual": "VERIFY_RECORD_ANONYMIZED"
+        },
+        {
+          "index": 12,
+          "field": "state",
+          "expected": "REDACTED",
+          "actual": "ANONYMIZED"
+        },
+        {
+          "index": 13,
+          "field": "system_id",
+          "expected": "analytics_platform",
+          "actual": "integration_service"
+        },
+        {
+          "index": 13,
+          "field": "resource_id",
+          "expected": "analytics_5208",
+          "actual": "data_flow_3827"
+        },
+        {
+          "index": 13,
+          "field": "operation",
+          "expected": "VERIFY_RECORD_ANONYMIZED",
+          "actual": "VERIFY_DATA_FLOW_DISABLED"
+        },
+        {
+          "index": 13,
+          "field": "state",
+          "expected": "ANONYMIZED",
+          "actual": "DISABLED"
+        },
+        {
+          "index": 14,
+          "field": "step_no",
+          "expected": 14,
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 14,
+          "field": "phase",
+          "expected": "VERIFICATION",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 14,
+          "field": "system_id",
+          "expected": "integration_service",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 14,
+          "field": "resource_id",
+          "expected": "data_flow_3827",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 14,
+          "field": "operation",
+          "expected": "VERIFY_DATA_FLOW_DISABLED",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 14,
+          "field": "state",
+          "expected": "DISABLED",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 14,
+          "field": "evidence_id",
+          "expected": "",
+          "actual": "<MISSING_STEP>"
+        }
+      ]
+    },
+    {
+      "case_id": "case_30",
+      "email": "camille.bernard86@outlook.com",
+      "audit_at": "2026-09-15T12:00:00Z",
+      "expected_status": "INCOMPLETE",
+      "actual_status": "INCOMPLETE",
+      "expected_step_count": 14,
+      "actual_step_count": 13,
+      "missing_steps": [
+        {
+          "step_no": 9,
+          "phase": "VERIFICATION",
+          "system_id": "account_service",
+          "resource_id": "account_4163",
+          "operation": "VERIFY_RECORD_ABSENT",
+          "state": "ABSENT",
+          "evidence_id": ""
+        },
+        {
+          "step_no": 11,
+          "phase": "VERIFICATION",
+          "system_id": "security_service",
+          "resource_id": "audit_record_1707",
+          "operation": "VERIFY_RECORD_PRESENT",
+          "state": "PRESENT",
+          "evidence_id": ""
+        }
+      ],
+      "extra_steps": [
+        {
+          "step_no": 9,
+          "phase": "VERIFICATION",
+          "system_id": "account_service",
+          "resource_id": "account_030",
+          "operation": "VERIFY_RECORD_ABSENT",
+          "state": "ABSENT",
+          "evidence_id": ""
+        }
+      ],
+      "field_diffs": [
+        {
+          "index": 9,
+          "field": "resource_id",
+          "expected": "account_4163",
+          "actual": "account_030"
+        },
+        {
+          "index": 11,
+          "field": "system_id",
+          "expected": "security_service",
+          "actual": "support_platform"
+        },
+        {
+          "index": 11,
+          "field": "resource_id",
+          "expected": "audit_record_1707",
+          "actual": "support_6477"
+        },
+        {
+          "index": 11,
+          "field": "operation",
+          "expected": "VERIFY_RECORD_PRESENT",
+          "actual": "VERIFY_RECORD_REDACTED"
+        },
+        {
+          "index": 11,
+          "field": "state",
+          "expected": "PRESENT",
+          "actual": "REDACTED"
+        },
+        {
+          "index": 12,
+          "field": "system_id",
+          "expected": "support_platform",
+          "actual": "analytics_platform"
+        },
+        {
+          "index": 12,
+          "field": "resource_id",
+          "expected": "support_6477",
+          "actual": "analytics_3697"
+        },
+        {
+          "index": 12,
+          "field": "operation",
+          "expected": "VERIFY_RECORD_REDACTED",
+          "actual": "VERIFY_RECORD_ANONYMIZED"
+        },
+        {
+          "index": 12,
+          "field": "state",
+          "expected": "REDACTED",
+          "actual": "ANONYMIZED"
+        },
+        {
+          "index": 13,
+          "field": "system_id",
+          "expected": "analytics_platform",
+          "actual": "integration_service"
+        },
+        {
+          "index": 13,
+          "field": "resource_id",
+          "expected": "analytics_3697",
+          "actual": "data_flow_8524"
+        },
+        {
+          "index": 13,
+          "field": "operation",
+          "expected": "VERIFY_RECORD_ANONYMIZED",
+          "actual": "VERIFY_DATA_FLOW_DISABLED"
+        },
+        {
+          "index": 13,
+          "field": "state",
+          "expected": "ANONYMIZED",
+          "actual": "DISABLED"
+        },
+        {
+          "index": 14,
+          "field": "step_no",
+          "expected": 14,
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 14,
+          "field": "phase",
+          "expected": "VERIFICATION",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 14,
+          "field": "system_id",
+          "expected": "integration_service",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 14,
+          "field": "resource_id",
+          "expected": "data_flow_8524",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 14,
+          "field": "operation",
+          "expected": "VERIFY_DATA_FLOW_DISABLED",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 14,
+          "field": "state",
+          "expected": "DISABLED",
+          "actual": "<MISSING_STEP>"
+        },
+        {
+          "index": 14,
+          "field": "evidence_id",
+          "expected": "",
+          "actual": "<MISSING_STEP>"
+        }
+      ]
+    },
+    {
+      "case_id": "case_31",
+      "email": "a.eze08@gmail.com",
+      "audit_at": "2026-09-15T12:00:00Z",
+      "expected_status": "COMPLETE",
+      "actual_status": "COMPLETE",
+      "expected_step_count": 3,
+      "actual_step_count": 3,
+      "missing_steps": [
+        {
+          "step_no": 1,
+          "phase": "VERIFICATION",
+          "system_id": "account_service",
+          "resource_id": "account_4857",
+          "operation": "VERIFY_RECORD_ABSENT",
+          "state": "ABSENT",
+          "evidence_id": "evidence_51"
+        }
+      ],
+      "extra_steps": [
+        {
+          "step_no": 1,
+          "phase": "VERIFICATION",
+          "system_id": "account_service",
+          "resource_id": "account_541",
+          "operation": "VERIFY_RECORD_ABSENT",
+          "state": "ABSENT",
+          "evidence_id": "evidence_92"
+        }
+      ],
+      "field_diffs": [
+        {
+          "index": 1,
+          "field": "resource_id",
+          "expected": "account_4857",
+          "actual": "account_541"
+        },
+        {
+          "index": 1,
+          "field": "evidence_id",
+          "expected": "evidence_51",
+          "actual": "evidence_92"
+        }
+      ]
+    },
+    {
+      "case_id": "case_32",
+      "email": "addo.kofi@gmail.com",
+      "audit_at": "2026-09-15T12:00:00Z",
+      "expected_status": "INCOMPLETE",
+      "actual_status": "INCOMPLETE",
+      "expected_step_count": 5,
+      "actual_step_count": 5,
+      "missing_steps": [
+        {
+          "step_no": 3,
+          "phase": "VERIFICATION",
+          "system_id": "account_service",
+          "resource_id": "account_8858",
+          "operation": "VERIFY_RECORD_ABSENT",
+          "state": "ABSENT",
+          "evidence_id": ""
+        }
+      ],
+      "extra_steps": [
+        {
+          "step_no": 3,
+          "phase": "VERIFICATION",
+          "system_id": "account_service",
+          "resource_id": "account_542",
+          "operation": "VERIFY_RECORD_ABSENT",
+          "state": "ABSENT",
+          "evidence_id": ""
+        }
+      ],
+      "field_diffs": [
+        {
+          "index": 3,
+          "field": "resource_id",
+          "expected": "account_8858",
+          "actual": "account_542"
+        }
+      ]
+    }
+  ]
+}
